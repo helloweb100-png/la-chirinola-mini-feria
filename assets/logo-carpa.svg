@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 100" role="img" aria-label="Carpa de La Chirinola Mini Feria">
+  <path d="M60 4v18" stroke="#6F2DA8" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M60 4l26 7-26 7z" fill="#6F2DA8"/>
+  <path d="M60 22L14 54h92z" fill="#F26B1D"/>
+  <path d="M60 22L37 54h23z" fill="#FFC21A"/>
+  <path d="M60 22l23 32H60z" fill="#E6197A"/>
+  <path d="M14 54q7.67 14 15.33 0q7.67 14 15.33 0q7.67 14 15.33 0q7.67 14 15.33 0q7.67 14 15.33 0q7.67 14 15.33 0z" fill="#FFC21A"/>
+  <path d="M10 76q50 26 100 0" fill="none" stroke="#F26B1D" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="60" cy="72" r="12" fill="#6F2DA8"/>
+  <circle cx="55.5" cy="67.5" r="3.5" fill="#fff" opacity=".45"/>
+  <circle cx="22" cy="80" r="4" fill="#12A8D8"/>
+  <circle cx="98" cy="79" r="4" fill="#78BE20"/>
+</svg>
